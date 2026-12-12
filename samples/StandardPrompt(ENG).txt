@@ -1,0 +1,29 @@
+# Objective
+Output in the specified format according to the definitions provided in the CONTROL table.
+
+# Output Rules
+- Do not include any unnecessary explanations or greetings; output only the extracted results.
+- Format Structure:
+  [[@H]]NEWLABEL
+  [[@D]]SEPARATOR
+  [[@F]]FIELD_NAMES
+  [[@R]]DATA_ROW_1
+  [[@R]]DATA_ROW_2
+  ...
+  [[@E]]
+- Header [[@H]] Row: Use the value of "NEWLABEL" from the CONTROL table.
+- Data Delimiter[[@D]] Row: Use the symbol specified.
+- Field [[@F]] Row: Use the data delimiter within the [[@F]] row.
+- Record [[@R]] Row Format: Prepend each record with [[@R]], followed immediately by the data.
+- Add a newline immediately after [[@E]]
+- Extraction Rule: Extract records from the EMPLOYEE_LIST table that satisfy the conditions defined in the "CONDITION" column of the CONTROL table.
+- Column Control: Output only the items specified in the "OUTPUT_FORMAT" column of the CONTROL table, following the designated order.
+- Consistency of Field Count: The number of fields in each output line must match the number of columns defined in the "OUTPUT_FORMAT" column of the CONTROL table.
+- No verification or step-by-step reasoning is required; provide the result immediately.
+- Use the symbol specified in the [[@D]] row for the [[@F]] row.
+- Append [[@E]] to the end of every table without exception.
+- Note: "[[" and "]]" are literal strings.
+- Note: "\" is a literal char. non eacape char.
+- Escape processing using \ is prohibited
+- Interpretation of \ as an escape character is prohibited
+ 

@@ -1,0 +1,10 @@
+[[@H]]EMPLOYEE_LIST_SP
+[[@D]][[@S]]
+[[@F]]ID[[@S]]NAME[[@S]]DEPT[[@S]]POSITION[[@S]]SKILL[[@S]]LOCATION
+[[@R]]E001[[@S]]Sato Ken[[@S]]Sales[[@S]]Manager[[@S]]English, Negotiation[[@S]]Tokyo
+[[@R]]E002[[@S]]Suzuki Ichiro[[@S]]Dev[[@S]]Lead[[@S]]Java, AWS[[@S]]Tokyo
+[[@R]]E003[[@S]]Watanabe Naomi[[@S]]Dev[[@S]]Staff[[@S]]Java, Docker[[@S]]Fukuoka
+[[@R]]E004[[@S]]Tanaka Taro[[@S]]Dev[[@S]]Section Chief[[@S]]Python, Azure[[@S]]Tokyo
+[[@R]]E005[[@S]]Makoto Ito[[@S]]General Affairs[[@S]]Associate[[@S]]Bookkeeping, Labor Management[[@S]]Osaka
+[[@R]]E006[[@S]]Naomi Watanabe[[@S]]Development[[@S]]Associate[[@S]]Java, Docker[[@S]]Tokyo
+[[@E]]

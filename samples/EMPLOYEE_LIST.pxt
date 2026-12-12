@@ -1,0 +1,10 @@
+[[@H]]EMPLOYEE_LIST_SP
+[[@D]]|
+[[@F]]ID|NAME|DEPT|POSITION|SKILL|LOCATION
+[[@R]]E001|Sato Ken|Sales|Manager|English, Negotiation|Tokyo
+[[@R]]E002|Suzuki Ichiro|Dev|Lead|Java, AWS|Tokyo
+[[@R]]E003|Watanabe Naomi|Dev|Staff|Java, Docker|Fukuoka
+[[@R]]E004|Tanaka Taro|Dev|Section Chief|Python, Azure|Tokyo
+[[@R]]E005|Makoto Ito|General Affairs|Associate|Bookkeeping, Labor Management|Osaka
+[[@R]]E006|Naomi Watanabe|Development|Associate|Java, Docker|Tokyo
+[[@E]]

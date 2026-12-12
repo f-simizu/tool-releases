@@ -1,0 +1,47 @@
+# Objective
+Extract data from EMPLOYEE_LIST that meets the criteria defined in the CONTROL table and output it in the specified format.
+
+# Output Rules
+- Do not include any unnecessary explanations or greetings; output only the extracted results.
+- Format Structure: 
+  [[@H]]NEWLABEL
+  [[@D]]SEPARATOR
+  [[@F]]FIELD_NAMES
+  [[@R]]DATA_ROW_1
+  [[@R]]DATA_ROW_2
+  ...
+  [[@E]]
+- Execute based on the content of "COMMAND" in the CONTROL table.
+- Header row ([[@H]]): Use the value from "NEWLABEL" in the CONTROL table.
+- Separator row ([[@D]]): Output the symbol specified in "[[@D]]" within the CONTROL table as a single line.
+- Do not omit any separators under any circumstances.
+- Field name row ([[@F]]): Output the field names specified in "OUTPUT_FORMAT", using the separator defined in "[[@D]]" within the CONTROL table.
+- Each record row ([[@R]]):
+- Prefix each line with [[@R]].
+- Display data according to the order of fields specified in "OUTPUT_FORMAT".
+- Use the symbol specified in "[[@D]]" as the delimiter between items.
+- Ensure that the number of fields in each output row matches the number of items defined in "OUTPUT_FORMAT".
+- Constraints: Do not output any verification processes or reasoning; present only the direct results.
+- No confirmation or double-checking is required. Provide an immediate response based on intuition.
+- "[[" and "]]" are part of the data (literal strings).
+- Note: "[[" and "]]" are literal strings.
+- Note: "\" is a literal char. non eacape char.
+- Escape processing using \ is prohibited
+- Interpretation of \ as an escape character is prohibited
+
+# Input Data
+[[@H]]CONTROL
+[[@D]][[@S]]
+[[@F]]COMMAND[[@S]]CONDITION[[@S]]OUTPUT_FORMAT[[@S]]NEWLABEL
+[[@R]]EXTRACT from EMPLOYEE_LIST[[@S]]DEPT is "Dev" AND SKILL contains "Java"[[@S]]NAME DEPT POSITION SKILL[[@S]]EMPLOYEE_SELECT
+[[@E]]
+[[@H]]EMPLOYEE_LIST
+[[@D]][[@S]]
+[[@F]]ID[[@S]]NAME[[@S]]DEPT[[@S]]POSITION[[@S]]SKILL
+[[@R]]E001[[@S]]Sato Ken[[@S]]Sales[[@S]]Manager[[@S]]English, Negotiation
+[[@R]]E002[[@S]]Suzuki Ichiro[[@S]]Dev[[@S]]Lead[[@S]]Java, AWS
+[[@R]]E003[[@S]]Watanabe Naomi[[@S]]Dev[[@S]]Staff[[@S]]Java, Docker
+[[@R]]E004[[@S]]Tanaka Taro[[@S]]Dev[[@S]]Section Chief[[@S]]Python, Azure[[@S]]Tokyo
+[[@R]]E005[[@S]]Makoto Ito[[@S]]General Affairs[[@S]]Associate[[@S]]Bookkeeping, Labor Management[[@S]]Osaka
+[[@R]]E006[[@S]]Naomi Watanabe[[@S]]Development[[@S]]Associate[[@S]]Java, Docker[[@S]]Tokyo
+[[@E]]

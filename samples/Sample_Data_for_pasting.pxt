@@ -1,0 +1,15 @@
+[[@H]]CONTROL
+[[@D]]|
+[[@F]]COMMAND|CONDITION|OUTPUT_FORMAT|NEWLABEL
+[[@R]]EXTRACT from EMPLOYEE_LIST|DEPT is "Dev" AND SKILL contains "Java"|NAME DEPT POSITION SKILL|EMPLOYEE_SELECT
+[[@E]]
+[[@H]]EMPLOYEE_LIST
+[[@D]]|
+[[@F]]ID|NAME|DEPT|POSITION|SKILL|LOCATION
+[[@R]]E001|Ken Sato|Sales|Manager|English, Negotiation|Tokyo
+[[@R]]E002|Ichiro Suzuki|Development|Chief|Java, AWS|Osaka
+[[@R]]E003|Hanako Takahashi|Sales|Associate|English, Document Creation|Fukuoka
+[[@R]]E004|Taro Tanaka|Development|Section Chief|Python, Azure|Tokyo
+[[@R]]E005|Makoto Ito|General Affairs|Associate|Bookkeeping, Labor Management|Osaka
+[[@R]]E006|Naomi Watanabe|Development|Associate|Java, Docker|Tokyo
+[[@E]]
