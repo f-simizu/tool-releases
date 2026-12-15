@@ -11,6 +11,13 @@
 ## ✨ Key Features
 "Stop struggling with messy LLM outputs and fragile JSON parsing. This protocol provides a robust, tag-based framework to decouple instructions from data, enabling seamless integration between LLMs and your existing workflows (Python, Excel, Databases)." 
 
+🚀 Ready-to-use Python Parser Included
+Don't reinvent the wheel. I have included a lightweight, high-performance Python parser that allows you to:
+
+Convert the custom format into native Python dictionaries or lists instantly.
+Integrate seamlessly with your existing data pipelines (Pand_as, SQL, etc.).
+Handle edge cases and malformed lines gracefully without crashing the entire process.
+
 In the era of LLMs, we face a new bottleneck: the friction between unstructured human thought and rigid machine-readable formats. Traditional formats like JSON or CSV often fail when handled by probabilistic models due to escaping errors, delimiter collisions, or structural inconsistencies.
 
 **ADP (AI-Data-Protocol)** is designed to eliminate this friction. It provides a resilient, "escape-free," and highly intuitive protocol that allows anyone to transform messy intentions into robust, structured data using local LLMs. 
