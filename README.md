@@ -3,18 +3,10 @@
 # ADP (AI-Data-Protocol)
 ### *Transforming Thought into Structured Data*
 
+[![License: MIT](https://img.shields. much.io/badge/License-MIT-yellow.svg)][def]
+
 ## 🚀 Vision
 **"Bridging the gap between human intent and machine-ready data."**
-
-## ✨ Key Features
-"Stop struggling with messy LLM outputs and fragile JSON parsing. This protocol provides a robust, tag-based framework to decouple instructions from data, enabling seamless integration between LLMs and your existing workflows (Python, Excel, Databases)." 
-
-🚀 Ready-to-use Python Parser Included
-Don't reinvent the wheel. I have included a lightweight, high-performance Python parser that allows you to:
-
-Convert the custom format into native Python dictionaries or lists instantly.
-Integrate seamlessly with your existing data pipelines (Pand_as, SQL, etc.).
-Handle edge cases and malformed lines gracefully without crashing the entire process.
 
 In the era of LLMs, we face a new bottleneck: the friction between unstructured human thought and rigid machine-readable formats. Traditional formats like JSON or CSV often fail when handled by probabilistic models due to escaping errors, delimiter collisions, or structural inconsistencies.
 
@@ -25,6 +17,8 @@ We don'    *   **Minimal Friction**: No complex escaping, no tedious formatting.
     *   **Human-Cent_Centric**: Built for real-world workflows where humans verify and machines process.
 
 ---
+
+## ✨ Key Features
 
 ### 🛡️ Escape-Free Parsing (Field-Count Based)
 Forget about backslashes and quotes. ADP uses a field-count based parsing mechanism. As long as the number of fields is predefined, the last column can contain any character—including delimiters—without breaking the structure.
