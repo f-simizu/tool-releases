@@ -3,8 +3,6 @@
 # ADP (AI-Data-Protocol)
 ### *Transforming Thought into Structured Data*
 
-[![License: MIT](https://img.shields. much.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
 ## 🚀 Vision
 **"Bridging the gap between human intent and machine-ready data."**
 
@@ -94,3 +92,5 @@ This is a living project. We welcome contributions in the form of:
 
 ## 📄 License
 MIT License. See `LICENSE` for details.
+
+[def]: https://opensource.org/licenses/MIT
