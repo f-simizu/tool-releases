@@ -1,27 +1,27 @@
----
-
 # ADP (AI-Data-Protocol)
 ### *Transforming Thought into Structured Data*
 
-[![License: MIT](https://img.shields. much.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 🚀 Vision
 **"Bridging the gap between human intent and machine-ready data."**
 
 In the era of LLMs, we face a new bottleneck: the friction between unstructured human thought and rigid machine-readable formats. Traditional formats like JSON or CSV often fail when handled by probabilistic models due to escaping errors, delimiter collisions, or structural inconsistencies.
 
-**ADP (AI-Data-Protocol)** is designed to eliminate this friction. It provides a resilient, "escape-free," and highly intuitive protocol that allows anyone to transform messy intentions into robust, structured data using local LLMs. 
+ADP (AI-Data-Protocol) is designed to eliminate this friction. It provides a resilient, "escape-free," and highly intuitive protocol that allows anyone to transform messy intentions into robust, structured data using local LLMs. 
 
-We don'    *   **Minimal Friction**: No complex escaping, no tedious formatting.
-    *   **High Reliability**: A design that embraces the nature of LLMs while enforcing strict structural integrity.
-    *   **Human-Cent_Centric**: Built for real-world workflows where humans verify and machines process.
+Our core principles:
+* **Minimal Friction**: No complex escaping, no tedious formatting.
+* **High Reliability**: A design that embraces the nature of LLMs while enforcing strict structural integrity.
+* **Human-Centric**: Built for real-world workflows where humans verify and machines process.
 
 ---
 
 ## ✨ Key Features
 
 ### 🛡️ Escape-Free Parsing (Field-Count Based)
-Forget about backslashes and quotes. ADP uses a field-count based parsing mechanism. As long as the number of fields is predefined, the last column can contain any character—including delimiters—without breaking the structure.
+Forget about backslashes and quotes. ADP uses a field-count based parsing mechanism. As long as the number of fields is predefined, the last column can contain any character—including delimiters—without breaking the structure. 
+Note: Intermediate fields must not contain the delimiter to ensure parsing integrity.
 
 ### 👁️ Visual Verification with DataGrifView Reader
 Don't guess if your data is correct. Our companion tool, **DataGrifView Reader**, provides instant visual feedback. If a row violates the protocol, it changes color, allowing for immediate manual correction.
@@ -31,12 +31,23 @@ Designed to work seamlessly with local LLM runners like **Ollama**. Optimized fo
 
 ---
 
+## 📖 Protocol Tag Definitions
+
+The ADP template uses the following tags to define the structure:
+* `[[@H]]`: Header (Defines the name of the data block)
+* `[[@D]]`: Delimiter (Defines the character used to separate fields)
+* `[[@F]]`: Field Structure (Defines the column names and order)
+* `[[@R]]`: Rule (Defines the extraction logic and instructions)
+* `[[@E]]`: End (Marks the end of a block)
+
+---
+
 ## ⚡ Quick Start Guide
 
 Get up and running in minutes.
 
 ### 1. Prepare Your Prompt
-Use our template to define your requirements. You only need to modify three parameters: `CONDITION`, `FIELD`, and `SPLITER`.
+Use our template to define your requirements. You only need to modify three parameters: Delimiter, Field Structure, and Rule.
 
 ```text
 # Example Prompt Template
@@ -49,40 +60,3 @@ Use our template to define your requirements. You only need to modify three para
 [[@H]]EMPLOYEE_LIST
 ... (Your Data) ...
 [[@E]]
-```
-
-### 2. Execute via LLM
-Input the prompt into your local LLM (e.g., Ollm via API mode).
-* **Recommended Model**: `gemma4:e4b` or higher.
-* **Recommended Setting**: `temperature: 0` (to ensure deterministic, structural accuracy).
-
-### 3. Verify with Reader
-Copy the LLM output and open it in the **DataGrifView Reader**.
-* **Green/Normal**: Data is structurally sound.
-* **Color Change**: Indicates a parsing anomaly. Correct it immediately in the editor.
-
-### 4. Export to Excel
-Once validated, export the data directly to Excel for immediate business use.
-
----
-
-## 🛠️ Technical Architecture
-
-| Layer | Component | Role |
-| :--- | :--- | :--- |
-| **Input** | Human Intent | Unstructured instructions or datasets. |
-| **Engine** | LLM (Ollama) | Transforms intent into ADP-formatted blocks. |
-| **Protocol** | **ADP** | Ensures structural integrity via Field-Count Parsing. |
-| **Interface**| DataGrifView Reader | Provides visual validation and manual correction. |
-| **Output** | Excel / DB | Final destination for structured, high-quality data. |
-
----
-
-## 🤝 Contributing
-This is a living project. We welcome contributions in the form of:
-* New-format templates.
-* Improved parsing logic.
-* Community samples for specialized industries.
-
-## 📄 License
-MIT License. See `LICENSE` for details.
