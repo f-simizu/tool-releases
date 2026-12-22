@@ -7,15 +7,6 @@
 
 ## 🚀 Vision
 **"Bridging the gap between human intent and machine-ready data."**
-
-In the era of LLMs, we face a new bottleneck: the friction between unstructured human thought and rigid machine-readable formats. Traditional formats like JSON or CSV often fail when handled by probabilistic models due to escaping errors, delimiter collisions, or structural inconsistencies.
-
-**ADP (AI-Data-Protocol)** is designed to eliminate this friction. It provides a resilient, "escape-free," and highly intuitive protocol that allows anyone to transform messy intentions into robust, structured data using local LLMs. 
-
-We don'    *   **Minimal Friction**: No complex escaping, no tedious formatting.
-    *   **High Reliability**: A design that embraces the nature of LLMs while enforcing strict structural integrity.
-    *   **Human-Cent_Centric**: Built for real-world workflows where humans verify and machines process.
-
 ---
 
 ## ✨ Key Features
